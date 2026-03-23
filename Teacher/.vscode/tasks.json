@@ -1,0 +1,23 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build with g++",
+            "type": "shell",//表示在终端中执行命令
+            "command": "g++ -std=c++17 .\\Brick -o BrickGame.exe -Iinclude -Llib -lraylib -lopengl32 -lgdi32 -lwinmm",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$gcc"],
+            "detail": "直接用 g++ 编译"
+        },
+        {
+            "label": "Run Game",
+            "type": "shell",
+            "command": "./BrickGame",
+            "dependsOn": ["Build with g++"],
+            "problemMatcher": []
+        }
+    ]
+}
