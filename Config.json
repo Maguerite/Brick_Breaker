@@ -1,0 +1,23 @@
+{
+  "screen_width": 800,
+  "screen_height": 600,
+
+  "ball_radius": 8,
+  "ball_speed_x": 200,
+  "ball_speed_y": -200,
+
+  "paddle_width": 100,
+  "paddle_height": 15,
+  "paddle_speed": 450,
+
+  "brick_rows": 5,
+  "brick_cols": 10,
+  "brick_width": 60,
+  "brick_height": 20,
+  "brick_padding": 5,
+  "brick_offset_left": 35,
+  "brick_offset_top": 40,
+
+  "initial_lives": 3,
+  "score_per_brick": 10
+}
